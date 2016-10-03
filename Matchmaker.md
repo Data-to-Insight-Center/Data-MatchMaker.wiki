@@ -17,17 +17,10 @@ Matchmaker is a rule based framework which provides recommendations for matching
 ### JSON-LD profiles
 
 Research Object
-
+```json
     {
       "@context": {
-        "identifier": "http://mm.sample.org/RO/identifier",
-        "title": "http://mm.sample.org/RO/title",
-        "creator": "http://mm.sample.org/RO/creator",
-        "abstract": "http://mm.sample.org/RO/abstract",
-        "creationDate": "http://mm.sample.org/RO/creationDate",
-        "totalSize": "http://mm.sample.org/RO/totalSize",
-        "maxFileSize": "http://mm.sample.org/RO/maxFileSize",
-        "maxCollectionDepth": "http://mm.sample.org/RO/maxCollectionDepth"
+        ....
       },
       "identifier": "sample0-ro1",
       "title": "Sample0 - Research Object",
@@ -38,3 +31,4 @@ Research Object
       "maxFileSize": "10000",
       "maxCollectionDepth": "3"
     }
+```
