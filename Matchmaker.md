@@ -34,3 +34,32 @@ Research Object
       "maxCollectionDepth": "3"
     }
 ```
+
+Repository
+```json
+    {
+      "@context": {
+        ...
+      },
+      "orgidentifier": "repoAlice",
+      "repositoryName": "Alice Repository",
+      "repositoryURL": "http://mm.sample0.org/repository/alice",
+      "maxFileSize": "50000",
+      "totalSize": "100000",
+      "maxCollectionDepth": "1"
+    }
+```
+
+Person
+```json
+    {
+      "@context": {
+        ...
+      },
+      "identifier": "http://orcid.org/0000-0003-2934-0002",
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "jsmith@indiana.edu",
+      "affiliation": "Indiana University"
+    }
+```
