@@ -16,11 +16,13 @@ Matchmaker is a rule based framework which provides recommendations for matching
 
 ### JSON-LD profiles
 
+Profiles of Research Objects, Repositories and People are represented using JSON-LD documents. Following samples are taken from the matchmaking [sample0](https://github.com/Data-to-Insight-Center/SA-Matchmaker/tree/master/samples/sample0).
+
 Research Object
 ```json
     {
       "@context": {
-        ....
+        ...
       },
       "identifier": "sample0-ro1",
       "title": "Sample0 - Research Object",
