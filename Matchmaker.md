@@ -16,7 +16,7 @@ Matchmaker is a rule based framework which provides recommendations for matching
 
 ### JSON-LD profiles
 
-Profiles of Research Objects, Repositories and People are represented using JSON-LD documents. Following samples are taken from the matchmaking [sample0](https://github.com/Data-to-Insight-Center/SA-Matchmaker/tree/master/samples/sample0).
+Profiles of Research Objects, Repositories and People are represented using JSON-LD documents. Following samples are taken from the matchmaking [sample0](https://github.com/Data-to-Insight-Center/SA-Matchmaker/tree/master/samples/sample0). 
 
 Research Object
 ```json
@@ -63,3 +63,6 @@ Person
       "affiliation": "Indiana University"
     }
 ```
+
+As shown in the above samples, all the properties of research objects, repositories and people are represented in JSON-LD profiles. Users of this project can define their own profiles for all three types and configure matchmaker to use their custom profiles.
+
