@@ -6,4 +6,8 @@ Researchers publish their data to make them shareable, citable and reusable. In 
 
 Research objects can come from various scientific domains. Based on the area of research, there can be many differences in research objects. There are lot of metadata standards used to describe data in the research object based on the scientific domain. In addition to that data formats, way they are interpreted and shared can also be different. On the other hand, the data preservation repositories also differ a lot when it comes to how they persist data, maintain metadata, sharing policies, licences etc. The researcher is also interested in finding the correct place for her data depending on her affiliation, area of research etc. Therefore, in the process of publishing data, it is extremely important to find the right match between the research object, researcher and data preservation repository.
 
+Matchmaker helps to find the best matching repository for a new research object created by a certain researcher. It uses information from pre-defined profiles of all three parties as shown in the diagram below.
+
+## How Matchmaker Works
+
 Matchmaker is a rule based framework which provides recommendations for matching research objects, repositories and researchers. Matching rules can be defined using a rules language and those can be dynamically updated in run-time to change the behavior of the Matchmaker. Research object, repository and person profiles are represented in JSON-LD format. Matchmaker is capable of generating POJO classes for profile templates and using them during rule execution time.
