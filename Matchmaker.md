@@ -72,9 +72,13 @@ Rules are used to compare properties from profiles during the matchmaking proces
 
 ### Run-time
 
-During the installation process, Matchmaker generates POJO classes for JSON-LD profile templates for research objects, repositories and people. When a new research object comes in for Matchmaking during run-time, all JSON-LD profiles are loaded into memory using the generated POJO classes. Drools rules are executed by comparing the property values read from POJO objects.
+During the installation process, Matchmaker generates POJO classes for JSON-LD profile templates for research objects, repositories and people. When a new research object comes in for Matchmaking during run-time, all JSON-LD profiles are loaded into memory using the generated POJO classes. Matchmaker supports two ways to access profiles. It can load profiles either from local file system or from a remote REST API. After loading the profiles as POJO objects, Drools rules are executed by comparing the property values read from POJO objects.
 
 ## Installation
 
 For complete instructions on how to install Matchmaker, please see the [installation guide](https://github.com/Data-to-Insight-Center/SA-Matchmaker). 
+
+## Samples
+
+Matchmaker comes with a set of samples which can be executed through the command prompt. These samples can be used to understand how Matchmaker generates POJO classes using template profiles, how the real profiles are loaded at run-time and how the matching results are presented. Please try the [samples](https://github.com/Data-to-Insight-Center/SA-Matchmaker/tree/master/samples) by following the instructions in the README file.
 
