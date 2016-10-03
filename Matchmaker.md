@@ -13,3 +13,20 @@ Matchmaker helps to find the best matching repository for a new research object 
 ## How Matchmaker Works
 
 Matchmaker is a rule based framework which provides recommendations for matching research objects, repositories and researchers. Matching rules can be defined using a rules language and those can be dynamically updated in run-time to change the behavior of the Matchmaker. Research object, repository and person profiles are represented in JSON-LD format. Matchmaker is capable of generating POJO classes for profile templates and using them during rule execution time.
+
+### JSON-LD profiles
+
+Research Object
+{
+  "@context": {
+    ...
+  },
+  "identifier": "sample0-ro1",
+  "title": "Sample0 - Research Object",
+  "creator": "John Smith",
+  "abstract": "Sample research object to test matchmaker funcitonality",
+  "creationDate": "09/20/2016",
+  "totalSize": "80000",
+  "maxFileSize": "10000",
+  "maxCollectionDepth": "3"
+}
