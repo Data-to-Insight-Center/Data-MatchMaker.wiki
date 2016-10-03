@@ -66,3 +66,7 @@ Person
 
 As shown in the above samples, all the properties of research objects, repositories and people are represented in JSON-LD profiles. Users of this project can define their own profiles for all three types and configure matchmaker to use their custom profiles.
 
+### Rules
+
+Rules are used to compare properties from profiles during the matchmaking process. For example, most repositories enforce limitations on the size of the research object before accepting it. One can define a rule to check the research object size given in its profile with the size limit set in the repository profile during the matchmaking process to filter out non-matching repositories. Matchmaking rules can be defined to check any condition like accepted metadata types, maximum collection depth etc. Matchmaker currently uses [JBoss Drools](http://www.drools.org/) rule engine to execute rules. Users can define rules in a ".drl" file. For example, check the [drools file in sample0](https://github.com/Data-to-Insight-Center/SA-Matchmaker/blob/master/samples/sample0/rules/ruleset1.drl).
+
