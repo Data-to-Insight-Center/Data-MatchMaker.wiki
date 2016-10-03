@@ -70,3 +70,11 @@ As shown in the above samples, all the properties of research objects, repositor
 
 Rules are used to compare properties from profiles during the matchmaking process. For example, most repositories enforce limitations on the size of the research object before accepting it. One can define a rule to check the research object size given in its profile with the size limit set in the repository profile during the matchmaking process to filter out non-matching repositories. Matchmaking rules can be defined to check any condition like accepted metadata types, maximum collection depth etc. Matchmaker currently uses [JBoss Drools](http://www.drools.org/) rule engine to execute rules. Users can define rules in a ".drl" file. For example, check the [drools file in sample0](https://github.com/Data-to-Insight-Center/SA-Matchmaker/blob/master/samples/sample0/rules/ruleset1.drl).
 
+### Run-time
+
+During the installation process, Matchmaker generates POJO classes for JSON-LD profile templates for research objects, repositories and people. When a new research object comes in for Matchmaking during run-time, all JSON-LD profiles are loaded into memory using the generated POJO classes. Drools rules are executed by comparing the property values read from POJO objects.
+
+## Installation
+
+For complete instructions on how to install Matchmaker, please see the [installation guide](https://github.com/Data-to-Insight-Center/SA-Matchmaker). 
+
