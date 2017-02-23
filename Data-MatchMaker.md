@@ -82,3 +82,7 @@ For complete instructions on how to install Data MatchMaker, please see the [ins
 
 Data MatchMaker comes with a set of samples which can be executed through the command prompt. These samples can be used to understand how Data MatchMaker generates POJO classes using template profiles, how the real profiles are loaded at run-time and how the matching results are presented. Please try the [samples](https://github.com/Data-to-Insight-Center/Data-MatchMaker/tree/master/samples) by following the instructions in the README file.
 
+## Acknowledgement
+
+Data MatchMaker is supported by the [SEAD project](http://sead-data.net/) and the IU [Data to Insight Center](http://d2i.indiana.edu) under the National Science Foundation with cooperative agreement #OCI0940824.
+
