@@ -1,8 +1,9 @@
 Data MatchMaker is a framework for matching Research Objects, Repositories and People during the data curation and publication process. This project is licensed under Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE­2.0). The code is copyrighted and copyright owned by The Trustees of Indiana University. Data MatchMaker is a product of the [Data to Insight Center](http://d2i.indiana.edu/) at Indiana University.
 
-## Quick Video
+## Quick Start Video
 
-[![Alt text](https://github.com/Data-to-Insight-Center/Data-MatchMaker/blob/master/docs/images/Data-MatchMaker-Video.png)](https://www.youtube.com/embed/1wASgJ-3eEA)
+<a href="https://www.youtube.com/embed/1wASgJ-3eEA" target="_blank"><img src="https://github.com/Data-to-Insight-Center/Data-MatchMaker/blob/master/docs/images/Data-MatchMaker-Video.png" 
+alt="IMAGE ALT TEXT HERE" width="854" height="480" border="10" /></a>
 
 ## Overview
 
