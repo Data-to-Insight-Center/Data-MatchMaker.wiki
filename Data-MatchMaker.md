@@ -2,7 +2,7 @@ Data MatchMaker is a framework for matching Research Objects, Repositories and P
 
 ## Quick Start Video
 
-[![IMAGE ALT LINK HERE](https://github.com/Data-to-Insight-Center/Data-MatchMaker/blob/master/docs/images/Data-MatchMaker-Video.png)](https://www.youtube.com/watch?v=1wASgJ-3eEA "target='_blank'")
+[![IMAGE ALT LINK HERE](https://github.com/Data-to-Insight-Center/Data-MatchMaker/blob/master/docs/images/Data-MatchMaker-Video.png)](https://www.youtube.com/watch?v=1wASgJ-3eEA target="_blank")
 
 ## Overview
 
