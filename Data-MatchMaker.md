@@ -1,5 +1,9 @@
 Data MatchMaker is a framework for matching Research Objects, Repositories and People during the data curation and publication process. This project is licensed under Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE­2.0). The code is copyrighted and copyright owned by The Trustees of Indiana University. Data MatchMaker is a product of the [Data to Insight Center](http://d2i.indiana.edu/) at Indiana University.
 
+## Quick Video
+
+<iframe width="854" height="480" src="https://www.youtube.com/watch?v=1wASgJ-3eEA" frameborder="0" allowfullscreen></iframe>
+
 ## Overview
 
 Researchers publish their data to make them shareable, citable and reusable. In most scenarios, after conducting an experiment and curating a collection of data, it is published into a data repository for long term preservation. In data publishing domain, a collection of data is often referred to as a "research object". During the publication process, a persistent identifier (Ex: DOI) is assigned to the research object so that researchers can easily cite it and reuse it. There are many data repositories like [ICPSR](https://www.icpsr.umich.edu/icpsrweb/), [IDEALS](https://www.ideals.illinois.edu/) and [IU SEAD Cloud](http://seadva.d2i.indiana.edu:8081/landing-page/home.html). And also, projects like [SEAD](http://sead-data.net/) and [DataONE](https://www.dataone.org/) help in data publication and reuse.
